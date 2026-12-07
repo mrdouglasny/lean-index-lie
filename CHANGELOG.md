@@ -1,6 +1,6 @@
-# Changelog (since 2026-11-23)
+# Changelog (since 2026-11-30)
 
-## New Declarations (86993)
+## New Declarations (88220)
 
 ### CubeToSU3Lean_QCDDynamics (+1228)
 
@@ -528,6 +528,60 @@
 - `TauCetiRoadmap.RepresentationTheory.SpinRepresentations.spinPQ` (abbrev) in roadmaps.SpinRepresentations.Suggested
 - `TauCetiRoadmap.RepresentationTheory.LieHighestWeight.IsDominantIntegral` (def) in roadmaps.LieHighestWeight.Suggested
 
+### arxiv-2510-21499 (+466)
+
+- `Arxiv251021499.WeylG2` (inductive) in Arxiv251021499
+- `Arxiv251021499.weylG2ToDihedral` (def) in Arxiv251021499
+- `Arxiv251021499.dihedralToWeylG2` (def) in Arxiv251021499
+- `Arxiv251021499.weylG2_left_inv` (lemma) in Arxiv251021499
+- `Arxiv251021499.weylG2_right_inv` (lemma) in Arxiv251021499
+- `Arxiv251021499.instFintypeWeylG2` (instance) in Challenge
+- `Arxiv251021499.dihMul` (def) in Challenge
+- `Arxiv251021499.dihInv` (def) in Challenge
+- `Arxiv251021499.weylG2_mul_assoc` (lemma) in Arxiv251021499
+- `Arxiv251021499.weylG2_one_mul` (lemma) in Arxiv251021499
+- `Arxiv251021499.weylG2_mul_one` (lemma) in Arxiv251021499
+- `Arxiv251021499.weylG2_inv_mul` (lemma) in Arxiv251021499
+- `Arxiv251021499.instGroupWeylG2` (instance) in Challenge
+- `Arxiv251021499.sGenG2` (def) in Challenge
+- `Arxiv251021499.lengthG2` (def) in Arxiv251021499
+- `Arxiv251021499.weylG2_coxeter_relations` (theorem) in Arxiv251021499
+- `Arxiv251021499.LaurentZ` (abbrev) in Challenge
+- `Arxiv251021499.vPow` (def) in Challenge
+- `Arxiv251021499.laurentMul` (def) in Challenge
+- `Arxiv251021499.barLaurent` (def) in Challenge
+- `Arxiv251021499.evalOneLaurent` (def) in Challenge
+- `Arxiv251021499.laurentMul_single` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_zero_l` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_zero_r` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_add_l` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_add_r` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_comm` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_assoc` (lemma) in Arxiv251021499
+- `Arxiv251021499.laurentMul_one_l` (lemma) in Arxiv251021499
+- `Arxiv251021499.instCommRingLaurentZ` (instance) in Challenge
+- `Arxiv251021499.vPow_mul` (lemma) in Arxiv251021499
+- `Arxiv251021499.barLaurent_add` (lemma) in Arxiv251021499
+- `Arxiv251021499.barLaurent_vPow` (lemma) in Arxiv251021499
+- `Arxiv251021499.barLaurent_mul` (lemma) in Arxiv251021499
+- `Arxiv251021499.HeckeG2` (def) in Challenge
+- `Arxiv251021499.instAddCommGroupHeckeG2` (instance) in Challenge
+- `Arxiv251021499.instModuleLaurentHeckeG2` (instance) in Challenge
+- `Arxiv251021499.stdHeckeG2` (def) in Challenge
+- `Arxiv251021499.hecke_add_apply` (lemma) in Arxiv251021499
+- `Arxiv251021499.hecke_zero_apply` (lemma) in Arxiv251021499
+- `Arxiv251021499.hecke_smul_apply` (lemma) in Arxiv251021499
+- `Arxiv251021499.hecke_sum_apply` (lemma) in Arxiv251021499
+- `Arxiv251021499.hecke_sum_std` (lemma) in Arxiv251021499
+- `Arxiv251021499.heckeGenLeft_add` (lemma) in Arxiv251021499
+- `Arxiv251021499.heckeGenLeft_smul` (lemma) in Arxiv251021499
+- `Arxiv251021499.heckeGenLeft` (def) in Challenge
+- `Arxiv251021499.heckeGenRight` (def) in Arxiv251021499
+- `Arxiv251021499.heckeAltLeft` (def) in Challenge
+- `Arxiv251021499.heckeWordLeft` (def) in Challenge
+- `Arxiv251021499.heckeGen_comm` (lemma) in Arxiv251021499
+- ... and 416 more
+
 ### coxeter (+205)
 
 - `Coxeter.ReflectionSet` (def) in Coxeter.PermutationRepresentation
@@ -753,6 +807,60 @@
 - `joyalRepresentation.orderEmbedding` (def) in JoyalRepresentationTheorem
 - `joyalRepresentation.heytingHom` (def) in JoyalRepresentationTheorem
 
+### law-from-game-theory (+320)
+
+- `Game.MooreMachine.nerodeSetoid` (def) in Game.Theorem6
+- `Game.MooreMachine.QuotState` (abbrev) in Game.Theorem6
+- `Game.MooreMachine.quotientStep` (def) in Game.Theorem6
+- `Game.MooreMachine.quotientOutput` (def) in Game.Theorem6
+- `Game.MooreMachine.quotient` (def) in Game.Theorem6
+- `Game.MooreMachine.quotient_stepStar_mk` (theorem) in Game.Theorem6
+- `Game.MooreMachine.quotient_output_stepStar` (theorem) in Game.Theorem6
+- `Game.MooreMachine.quotientHom` (def) in Game.Theorem6
+- `Game.MooreMachine.quotientHom_surjective` (theorem) in Game.Theorem6
+- `Game.MooreMachine.nerode_congruence` (theorem) in Game.Theorem6
+- `Game.MooreMachine.quotient_reachable` (theorem) in Game.Theorem6
+- `Game.MooreMachine.quotient_nerodeEquiv_iff` (theorem) in Game.Theorem6
+- `Game.MooreMachine.quotient_minimal` (theorem) in Game.Theorem6
+- `Game.MooreHom.map_stepStar` (theorem) in Game.Theorem6
+- `Game.MooreHom.output_stepStar` (theorem) in Game.Theorem6
+- `Game.MooreIso` (structure) in Game.Theorem6
+- `Game.reachWord` (def) in Game.Theorem6
+- `Game.reachWord_spec` (theorem) in Game.Theorem6
+- `Game.minimalMap` (def) in Game.Theorem6
+- `Game.minimalMap_eq_of_nerode` (theorem) in Game.Theorem6
+- `Game.minimalMap_spec` (theorem) in Game.Theorem6
+- `Game.quotientMap` (def) in Game.Theorem6
+- `Game.quotientMap_spec` (theorem) in Game.Theorem6
+- `Game.minimalToQuotient` (def) in Game.Theorem6
+- `Game.quotientMap_init` (theorem) in Game.Theorem6
+- `Game.quotientMap_step` (theorem) in Game.Theorem6
+- `Game.quotientMap_output` (theorem) in Game.Theorem6
+- `Game.minimalToQuotient_left_inv` (theorem) in Game.Theorem6
+- `Game.minimalToQuotient_right_inv` (theorem) in Game.Theorem6
+- `Game.quotientMap_step'` (theorem) in Game.Theorem6
+- `Game.quotientMap_output'` (theorem) in Game.Theorem6
+- `Game.quotientIso` (def) in Game.Theorem6
+- `Game.minimal_unique_up_to_iso` (theorem) in Game.Theorem6
+- `Game.behaviorallyEquivalent_iff_bisimilar` (theorem) in Game.Theorem6
+- `Game.CanonicalState` (structure) in Game.Theorem6
+- `Game.CanonicalData` (structure) in Game.Theorem6
+- `Game.CanonicalData.ruleCondition` (def) in Game.Theorem6
+- `Game.CanonicalData.gammaAux` (def) in Game.Theorem6
+- `Game.CanonicalData.ruleStatus` (def) in Game.Theorem6
+- `Game.CanonicalData.computeStatuses` (def) in Game.Theorem6
+- `Game.CanonicalData.finalStatus` (def) in Game.Theorem6
+- `Game.CanonicalData.emitted` (def) in Game.Theorem6
+- `Game.CanonicalData.recommend` (def) in Game.Theorem6
+- `Game.CanonicalData.permitted` (def) in Game.Theorem6
+- `Game.CanonicalData.step` (def) in Game.Theorem6
+- `Game.CanonicalData.step_eq_self_of_not_permitted` (theorem) in Game.Theorem6
+- `Game.CanonicalData.init` (def) in Game.Theorem6
+- `Game.CanonicalData.output` (def) in Game.Theorem6
+- `Game.CanonicalData.toMechanism` (def) in Game.Theorem6
+- `Game.CanonicalData.ruleStatus_detached_condition` (theorem) in Game.Theorem6
+- ... and 270 more
+
 ### lean-LieGroups (+1648)
 
 - `LieGroups.representationDifferential` (def) in LieGroups.IsotropyInnerProduct
@@ -806,6 +914,60 @@
 - `LieGroups.nonempty_lieEquivalenceIntegration` (theorem) in LieGroups.LieII
 - `LieGroups.integrateLieEquiv` (def) in LieGroups.LieII
 - ... and 1598 more
+
+### lean-POLY (+427)
+
+- `on` (theorem) in POLY.Composition
+- `with` (theorem) in POLY.Squarefree
+- `POLY.Polynomial.pseudoDivExponent` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivStep` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivModAux` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivMod` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoQuo` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoRem` (def) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivExponent_def` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivModAux_zero` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivModAux_succ` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoDivMod_def` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoQuo_def` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.pseudoRem_def` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.C_leadingCoeff_pow_mul_eq_aux` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.C_leadingCoeff_pow_mul_eq` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.dvd_pseudoRem` (theorem) in POLY.Division.PseudoDivision
+- `POLY.Polynomial.xgcdState` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdRemainder` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorLeft` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorRight` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdQuotient` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.IsXgcdLength` (def) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.isXgcdLength_iff` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdState_succ_fst` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdRemainder_zero` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdRemainder_one` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorLeft_zero` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorLeft_one` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorRight_zero` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorRight_one` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdState_snd` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdState_fst` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdQuotient_succ` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdRemainder_add_two` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorLeft_add_two` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorRight_add_two` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdRemainder_eq_add` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactorLeft_mul_add_xgcdCofactorRight_mul` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.xgcdCofactor_det` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.natDegree_xgcdRemainder_lt` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.IsXgcdLength.unique` (theorem) in POLY.Division.ExtendedEuclid
+- `POLY.Polynomial.IsLinearized` (def) in POLY.FiniteField.Linearized
+- `POLY.Polynomial.isLinearized_iff` (theorem) in POLY.FiniteField.Linearized
+- `POLY.Polynomial.isLinearized_zero` (theorem) in POLY.FiniteField.Linearized
+- `POLY.Polynomial.isLinearized_monomial` (theorem) in POLY.FiniteField.Linearized
+- `POLY.Polynomial.IsLinearized.add` (theorem) in POLY.FiniteField.Linearized
+- `POLY.Polynomial.order` (def) in POLY.FiniteField.Order
+- `POLY.Polynomial.order_def` (theorem) in POLY.FiniteField.Order
+- `POLY.Polynomial.order_pos_and_dvd` (theorem) in POLY.FiniteField.Order
+- ... and 377 more
 
 ### lean-ridgelet (+2723)
 
@@ -915,7 +1077,7 @@
 - `LieRings.FinitePlateau.MagnusProbe.Target.isMetabelian` (theorem) in LieRings.FinitePlateau.MagnusProbe
 - ... and 3024 more
 
-### mathlib4 (+6276)
+### mathlib4 (+6290)
 
 - `Action.tensor_ρ_apply` (theorem) in Mathlib.RepresentationTheory.Action
 - `AddEquiv.bracket_def` (theorem) in Mathlib.Algebra.Lie.TransferInstance
@@ -967,7 +1129,7 @@
 - `CartanMatrix.D_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 - `CartanMatrix.D_three'` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 - `CartanMatrix.D_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- ... and 6226 more
+- ... and 6240 more
 
 ### mini-representation-lie-theory (+6028)
 
@@ -1137,4 +1299,4 @@
 
 ## Update History (1 runs)
 
-- **2026-11-30T06:25:11.540978+00:00**: Checked 29 repos, updated 30, +80717 -0 declarations
+- **2026-12-07T06:21:28.530083+00:00**: Checked 32 repos, updated 33, +81930 -0 declarations
