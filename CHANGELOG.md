@@ -1,6 +1,60 @@
-# Changelog (since 2026-11-30)
+# Changelog (since 2026-12-07)
 
-## New Declarations (88220)
+## New Declarations (125536)
+
+### COST (+409)
+
+- `COST.Static.State` (abbrev) in COST.Static
+- `COST.Static.SelfSet` (def) in COST.Static
+- `COST.Static.Content` (def) in COST.Static
+- `COST.Static.SelfExist` (def) in COST.Static
+- `COST.Static.content_changes` (theorem) in COST.Static
+- `COST.Static.self_exist_all_times` (theorem) in COST.Static
+- `COST.Orders.SelfOrder` (def) in COST.Orders
+- `COST.Orders.selfOrder_succ` (theorem) in COST.Orders
+- `COST.Orders.selfOrder_chain` (theorem) in COST.Orders
+- `COST.TwoDim.Reg` (abbrev) in COST.TwoDim
+- `COST.TwoDim.RegSet` (def) in COST.TwoDim
+- `COST.TwoDim.RegExist` (def) in COST.TwoDim
+- `COST.TwoDim.MyReg` (def) in COST.TwoDim
+- `COST.TwoDim.my_reg_implies_exists` (theorem) in COST.TwoDim
+- `COST.TwoDim.S1` (def) in COST.TwoDim
+- `COST.TwoDim.R0` (def) in COST.TwoDim
+- `COST.TwoDim.one_dim_without_two_dim` (theorem) in COST.TwoDim
+- `COST.Boundary.Candidates` (def) in COST.Boundary
+- `COST.Boundary.SerialPrecise` (def) in COST.Boundary
+- `COST.Boundary.serial_iff_unity` (theorem) in COST.Boundary
+- `COST.Boundary.serial_no_negation` (theorem) in COST.Boundary
+- `COST.Boundary.serial_persistence` (theorem) in COST.Boundary
+- `COST.Boundary.emergent_conflict` (theorem) in COST.Boundary
+- `COST.Boundary.reflexMoment` (def) in COST.Boundary
+- `COST.Boundary.reflex_serial` (theorem) in COST.Boundary
+- `COST.Boundary.reflex_persistence` (theorem) in COST.Boundary
+- `COST.Boundary.split_supp_hug` (theorem) in COST.Boundary
+- `COST.Boundary.split_supp_push` (theorem) in COST.Boundary
+- `COST.Boundary.split_brain_not_serial` (theorem) in COST.Boundary
+- ``level_injective`` (theorem) in COST.Dimension
+- `COST.Dimension.Dimension` (abbrev) in COST.Dimension
+- `COST.Dimension.System` (structure) in COST.Dimension
+- `COST.Dimension.Capacity` (structure) in COST.Dimension
+- `COST.Dimension.capacity_le` (theorem) in COST.Dimension
+- `COST.Dimension.psi_one` (theorem) in COST.Dimension
+- `COST.Dimension.psi_two` (theorem) in COST.Dimension
+- `COST.Dimension.Level` (inductive) in COST.Dimension
+- `COST.Dimension.Level.dim` (def) in COST.Dimension
+- `COST.Dimension.Level.order` (def) in COST.Dimension
+- `COST.Dimension.Level.refersToSelf` (def) in COST.Dimension
+- `COST.Dimension.level_injective` (theorem) in COST.Dimension
+- `COST.Dimension.dim_order_insufficient` (theorem) in COST.Dimension
+- `COST.Dimension.collision_L1_L5` (theorem) in COST.Dimension
+- `COST.Dimension.collision_L4_L6` (theorem) in COST.Dimension
+- `COST.Dimension.referent_separates_L1_L5` (theorem) in COST.Dimension
+- `COST.Dimension.Level.code` (def) in COST.Dimension
+- `COST.Dimension.level_numbering_not_monotone` (theorem) in COST.Dimension
+- `COST.Dimension.ContentConscious` (def) in COST.Dimension
+- `COST.Dimension.MetaConscious` (def) in COST.Dimension
+- `COST.Dimension.ReportRequires2D` (def) in COST.Dimension
+- ... and 359 more
 
 ### CubeToSU3Lean_QCDDynamics (+1228)
 
@@ -582,6 +636,60 @@
 - `Arxiv251021499.heckeGen_comm` (lemma) in Arxiv251021499
 - ... and 416 more
 
+### computational-representation-theory (+7622)
+
+- `Variant` (inductive) in lean.EventErasureBenchmark
+- `Variant.label` (def) in lean.EventErasureBenchmark
+- `sweep` (def) in lean.EventErasureBenchmark
+- `occurrenceControl` (def) in lean.EventErasureBenchmark
+- `main` (def) in lean.SATBenchmark
+- `Case` (structure) in lean.SATBenchmark
+- `synthetic` (def) in lean.SATBenchmark
+- `equalityCase` (def) in lean.SATBenchmark
+- `cases` (def) in lean.SATBenchmark
+- `Phases` (structure) in lean.SATBenchmark
+- `Phases.add` (def) in lean.SATBenchmark
+- `timedTable` (def) in lean.SATBenchmark
+- `brute` (def) in lean.SATBenchmark
+- `result` (def) in lean.SATBenchmark
+- `counterOrder` (def) in lean.SATBenchmark
+- `counters` (def) in lean.SATBenchmark
+- `observedCounters` (def) in lean.SATBenchmark
+- `legacyDecide` (def) in lean.SATBenchmark
+- `runCase` (def) in lean.SATBenchmark
+- `timedPair` (def) in lean.SATBenchmark
+- `comparisonRow` (def) in lean.SATBenchmark
+- `stagedIteration` (def) in lean.SATBenchmark
+- `projectEven` (def) in lean.SATBenchmark
+- `stagedEven` (def) in lean.SATBenchmark
+- `sumEvents` (abbrev) in lean.SATBenchmark
+- `stagedComparison` (def) in lean.SATBenchmark
+- `observerComparison` (def) in lean.SATBenchmark
+- `Incidence.WitnessClass.budgetRegion` (def) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.isOpen_budgetRegion` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.budgetRegion_subset` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.budgetRegion_eq_pointCost_sublevel` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.budgetRegion_mono` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.budgetRegion_restrict` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.pointCost_restrict_open` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `Incidence.WitnessClass.compact_budget_cover` (theorem) in lean.CRT.Complexity.SectionProfiles
+- `CRT.Escape.controls_iff_sublevels` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.Controls.majorant` (def) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.Controls.majorant_spec` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.Controls.majorant_mono` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.Controls.le_majorant` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.controls_iff_monotone_majorant` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.Controls.majorant_comp_le` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.controls_of_exact_add` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.majorants_of_exact_add` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.PolynomialControl` (def) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.PolynomialControl.controls` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.PolynomialControl.id` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.PolynomialControl.of_affine` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.PolynomialControl.comp` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- `CRT.Escape.closedTail_rank_add` (theorem) in lean.CRT.Complexity.QuantitativeEscape
+- ... and 7572 more
+
 ### coxeter (+205)
 
 - `Coxeter.ReflectionSet` (def) in Coxeter.PermutationRepresentation
@@ -635,6 +743,114 @@
 - `Coxeter.bil_restrict_E_isPosSemidef` (theorem) in Coxeter.GeometricRepresentation
 - `Coxeter.bil_restrict_E_nondegenerate_iff` (theorem) in Coxeter.GeometricRepresentation
 - ... and 155 more
+
+### das-distinction-foundations (+673)
+
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor_assoc_comm_self_inv` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor_assoc` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor_comm` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor_self` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.distXor_lo` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.lo_distXor` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.seqExec` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.parallelSyndrome` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.frameAccum` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.sequential_to_parallel_spacetime_teleportation_exact` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.PauliFrame2Q` (structure) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.propagateFrameCZ` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.pauli_frame_cz_propagation_zero_qpu_depth` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.propagateFrameH` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.propagateFrameS` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.pauli_frame_hadamard_s_propagation_zero_qpu_depth` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.symp1Q` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.out_of_order_commuting_gate_symmetry` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.teleportedRawAngle` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.teleportationFixupAngle` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.universal_phase_teleportation_byproduct_fixup` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.Pauli4Q` (structure) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.symp4Q` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.stab422_X` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.stab422_Z` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.log422_X1` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.log422_Z1` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.log422_X2` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.log422_Z2` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.syndrome422` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.singleQubitError4` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.qec_422_code_detects_all_single_qubit_pauli_errors` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.dot3` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.allDist3` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.countOrthogonal3` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.simon_hidden_period_orthogonal_subspace_halving` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.TernaryWeight` (inductive) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.TernaryWeight.toInt` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.zzEigen` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.pow2` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.qubit_exponential_dimension_compression` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.quantum_llm_ternary_ising_and_qubit_compression` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.agiVerifyStep` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.agiQuantumSelfLoop` (def) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumOSAndOutOfOrderKernel.agi_quantum_popperian_self_loop_noise_immune_monotonicity` (theorem) in lean.QuantumOSAndOutOfOrderKernel
+- `DASFoundations.QuantumHighDimManifoldAndQwen4Boost.high_dim_hilbert_156q_exceeds_classical_memory_wall` (theorem) in lean.QuantumHighDimManifoldAndQwen4Boost
+- `DASFoundations.QuantumHighDimManifoldAndQwen4Boost.spinSign` (def) in lean.QuantumHighDimManifoldAndQwen4Boost
+- `DASFoundations.QuantumHighDimManifoldAndQwen4Boost.evenParity4Weight` (def) in lean.QuantumHighDimManifoldAndQwen4Boost
+- `DASFoundations.QuantumHighDimManifoldAndQwen4Boost.sumBool4` (def) in lean.QuantumHighDimManifoldAndQwen4Boost
+- ... and 623 more
+
+### dniester-problem-2-34-lean4 (+217)
+
+- `Dniester234.FieldCharZero` (class) in Dniester234
+- `Dniester234.fsub` (abbrev) in Dniester234
+- `Dniester234.fadd_zero` (theorem) in Dniester234
+- `Dniester234.fadd_right_neg` (theorem) in Dniester234
+- `Dniester234.fsub_self` (theorem) in Dniester234
+- `Dniester234.fmul_one` (theorem) in Dniester234
+- `Dniester234.fright_distrib` (theorem) in Dniester234
+- `Dniester234.fadd_left_cancel` (theorem) in Dniester234
+- `Dniester234.fadd_right_cancel` (theorem) in Dniester234
+- `Dniester234.fmul_zero` (theorem) in Dniester234
+- `Dniester234.fzero_mul` (theorem) in Dniester234
+- `Dniester234.fneg_eq_of_add_eq_zero` (theorem) in Dniester234
+- `Dniester234.fneg_zero` (theorem) in Dniester234
+- `Dniester234.fneg_neg` (theorem) in Dniester234
+- `Dniester234.fneg_add` (theorem) in Dniester234
+- `Dniester234.fmul_neg` (theorem) in Dniester234
+- `Dniester234.fneg_mul` (theorem) in Dniester234
+- `Dniester234.fneg_mul_neg` (theorem) in Dniester234
+- `Dniester234.fsub_eq_zero_iff` (theorem) in Dniester234
+- `Dniester234.fmul_sub` (theorem) in Dniester234
+- `Dniester234.fsub_mul` (theorem) in Dniester234
+- `Dniester234.finv_mul_cancel` (theorem) in Dniester234
+- `Dniester234.fmul_eq_zero` (theorem) in Dniester234
+- `Dniester234.fmul_ne_zero` (theorem) in Dniester234
+- `Dniester234.fnat_add` (theorem) in Dniester234
+- `Dniester234.fnat_one` (theorem) in Dniester234
+- `Dniester234.fone_ne_zero` (theorem) in Dniester234
+- `Dniester234.fsum` (def) in Dniester234
+- `Dniester234.fsum_zero` (theorem) in Dniester234
+- `Dniester234.fsum_congr` (theorem) in Dniester234
+- `Dniester234.fsum_add` (theorem) in Dniester234
+- `Dniester234.fsum_neg` (theorem) in Dniester234
+- `Dniester234.fsum_mul_left` (theorem) in Dniester234
+- `Dniester234.fsum_mul_right` (theorem) in Dniester234
+- `Dniester234.fsum_succ_shift` (theorem) in Dniester234
+- `Dniester234.fsum_reverse` (theorem) in Dniester234
+- `Dniester234.fsum_swap` (theorem) in Dniester234
+- `Dniester234.fsum_single` (theorem) in Dniester234
+- `Dniester234.Poly` (structure) in Dniester234
+- `Dniester234.Poly.ext` (theorem) in Dniester234
+- `Dniester234.Poly.zero` (def) in Dniester234
+- `Dniester234.Poly.const` (def) in Dniester234
+- `Dniester234.Poly.one` (def) in Dniester234
+- `Dniester234.Poly.X` (def) in Dniester234
+- `Dniester234.Poly.add` (def) in Dniester234
+- `Dniester234.Poly.neg` (def) in Dniester234
+- `Dniester234.Poly.sub` (def) in Dniester234
+- `Dniester234.Poly.smul` (def) in Dniester234
+- `Dniester234.Poly.mul` (def) in Dniester234
+- `Dniester234.Poly.pow` (def) in Dniester234
+- ... and 167 more
 
 ### finite-groups (+48)
 
@@ -740,6 +956,60 @@
 - `FlagMajor.card_phiW_eq_card_invRoots` (lemma) in FlagMajor.ParabolicWeyl
 - `FlagMajor.rhoVec_sub_rootSumU_phiW` (lemma) in FlagMajor.ParabolicWeyl
 - ... and 871 more
+
+### floatlib (+24835)
+
+- `x` (def) in FloatLib.Floats.Formats.Posit.Configured
+- `y` (def) in FloatLib.Floats.Formats.Posit.Configured
+- `lintRoots` (def) in lakefile
+- `linterOptions` (def) in tests.lakefile
+- `usage` (def) in tests.Oracle
+- `FloatLibTests.Check.core` (def) in tests.Check
+- `FloatLibTests.Check.kernels` (def) in tests.Check
+- `FloatLibTests.Check.canonicalBinary32Bits` (def) in tests.Check
+- `FloatLibTests.Check.canonicalBinary64Bits` (def) in tests.Check
+- `FloatLibTests.Check.binary32InteropFailures` (def) in tests.Check
+- `FloatLibTests.Check.nativeHalfFailures` (def) in tests.Check
+- `FloatLibTests.Check.binary64InteropFailures` (def) in tests.Check
+- `FloatLibTests.Check.native` (def) in tests.Check
+- `FloatLibTests.Check.runCheck` (def) in tests.Check
+- `FloatLibTests.Check.transcendentals` (def) in tests.Check
+- `FloatLibTests.Check.reduction` (def) in tests.Check
+- `FloatLibTests.Check.powers` (def) in tests.Check
+- `FloatLibTests.Check.arb` (def) in tests.Check
+- `FloatLibTests.Check.fmaExhaustive` (def) in tests.Check
+- `FloatLibTests.Check.complex` (def) in tests.Check
+- `FloatLibTests.Check.exampleCheck` (def) in tests.Check
+- `FloatLibTests.Check.allChecks` (def) in tests.Check
+- `FloatLibTests.Check.usage` (def) in tests.Check
+- `FloatLibBenchmarks.KernelReduction.OperandClass` (inductive) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.OperandKind` (inductive) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.Layout` (structure) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.Layout.word` (def) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.Layout.specials` (def) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.Layout.operands` (def) in benchmarks.kernel.Harness
+- `FloatLibBenchmarks.KernelReduction.run` (def) in benchmarks.kernel.Harness
+- `B8` (abbrev) in benchmarks.kernel.P3109
+- `B16` (abbrev) in benchmarks.kernel.P3109
+- `a` (def) in benchmarks.kernel.P3109
+- `b` (def) in benchmarks.kernel.P3109
+- `c` (def) in benchmarks.kernel.P3109
+- `u` (def) in benchmarks.kernel.P3109
+- `v` (def) in benchmarks.kernel.P3109
+- `w` (def) in benchmarks.kernel.P3109
+- `single` (def) in benchmarks.kernel.P3109
+- `double` (def) in benchmarks.kernel.P3109
+- `inputs` (def) in benchmarks.kernel.NVFP4
+- `FloatLibBenchmarks.KernelLoops.tenth` (def) in benchmarks.kernel.Loops
+- `FloatLibBenchmarks.KernelLoops.sumTenth` (def) in benchmarks.kernel.Loops
+- `FloatLibBenchmarks.KernelLoops.operand` (def) in benchmarks.kernel.Loops
+- `FloatLibBenchmarks.KernelLoops.sum64` (def) in benchmarks.kernel.Loops
+- `FloatLibBenchmarks.KernelLoops.dot64` (def) in benchmarks.kernel.Loops
+- `format` (def) in benchmarks.kernel.NVFP4
+- `policy` (def) in benchmarks.kernel.NVFP4
+- `tensor` (def) in benchmarks.kernel.NVFP4
+- `word` (def) in benchmarks.kernel.NVFP4
+- ... and 24785 more
 
 ### gelfand-kirillov-g2-cn (+262)
 
@@ -915,59 +1185,59 @@
 - `LieGroups.integrateLieEquiv` (def) in LieGroups.LieII
 - ... and 1598 more
 
-### lean-POLY (+427)
+### lean-POLY (+3660)
 
-- `on` (theorem) in POLY.Composition
+- `on` (theorem) in POLY.Irreducibility.SmallValues
 - `with` (theorem) in POLY.Squarefree
-- `POLY.Polynomial.pseudoDivExponent` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivStep` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivModAux` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivMod` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoQuo` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoRem` (def) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivExponent_def` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivModAux_zero` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivModAux_succ` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoDivMod_def` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoQuo_def` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.pseudoRem_def` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.C_leadingCoeff_pow_mul_eq_aux` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.C_leadingCoeff_pow_mul_eq` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.dvd_pseudoRem` (theorem) in POLY.Division.PseudoDivision
-- `POLY.Polynomial.xgcdState` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdRemainder` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorLeft` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorRight` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdQuotient` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.IsXgcdLength` (def) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.isXgcdLength_iff` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdState_succ_fst` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdRemainder_zero` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdRemainder_one` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorLeft_zero` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorLeft_one` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorRight_zero` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorRight_one` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdState_snd` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdState_fst` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdQuotient_succ` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdRemainder_add_two` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorLeft_add_two` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorRight_add_two` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdRemainder_eq_add` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactorLeft_mul_add_xgcdCofactorRight_mul` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.xgcdCofactor_det` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.natDegree_xgcdRemainder_lt` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.IsXgcdLength.unique` (theorem) in POLY.Division.ExtendedEuclid
-- `POLY.Polynomial.IsLinearized` (def) in POLY.FiniteField.Linearized
-- `POLY.Polynomial.isLinearized_iff` (theorem) in POLY.FiniteField.Linearized
-- `POLY.Polynomial.isLinearized_zero` (theorem) in POLY.FiniteField.Linearized
-- `POLY.Polynomial.isLinearized_monomial` (theorem) in POLY.FiniteField.Linearized
-- `POLY.Polynomial.IsLinearized.add` (theorem) in POLY.FiniteField.Linearized
-- `POLY.Polynomial.order` (def) in POLY.FiniteField.Order
-- `POLY.Polynomial.order_def` (theorem) in POLY.FiniteField.Order
-- `POLY.Polynomial.order_pos_and_dvd` (theorem) in POLY.FiniteField.Order
-- ... and 377 more
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.IsBasicInvariants` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.BinaryQuartic` (abbrev) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.BinaryQuartic.invI` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.BinaryQuartic.invJ` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.hsymmAlgHom` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.psumAlgHom` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.waringCoeff` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.IsAlternating` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.isAlternating_alternant` (theorem) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.sq_alternant_fin_two` (theorem) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.sq_alternant_fin_three` (theorem) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.FormIndex` (abbrev) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.formCoeffs` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.formInvariants` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryIndex` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryCoeff` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryCoeffInt` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryRaise` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryLower` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.binaryInvariantsOfDegree` (abbrev) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.SymmetricPolynomialsAndBinaryForms.boxPartitionCount` (def) in Roadmaps.SymmetricPolynomialsAndBinaryForms.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.bezout` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.pseudoDivModAux` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.pseudoQuo` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.pseudoRem` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.xgcdRemainder` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.xgcdCofactorLeft` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.xgcdCofactorRight` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength.unique` (theorem) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength.xgcdRemainder_eq` (theorem) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength.xgcdAux_eq` (theorem) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength.gcdA_eq` (theorem) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.IsXgcdLength.gcdB_eq` (theorem) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.squarefreeFactor` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.yunV` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.yunW` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialRemainderSequencesAndResultants.Polynomial.yunFactor` (def) in Roadmaps.PolynomialRemainderSequencesAndResultants.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.Indecomposable` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.compList` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.IsCompleteDecomposition` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.natDegree_compList` (theorem) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.comp_right_cancel` (theorem) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.rightComponents` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.dicksonCoeff` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.dickson_one_one_comp_two_mul_X` (theorem) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.IsRittSolution` (def) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- `TauCetiRoadmap.PolynomialDecompositionAndRittTheory.ritt_second` (theorem) in Roadmaps.PolynomialDecompositionAndRittTheory.Suggested
+- ... and 3610 more
 
 ### lean-ridgelet (+2723)
 
@@ -1077,7 +1347,7 @@
 - `LieRings.FinitePlateau.MagnusProbe.Target.isMetabelian` (theorem) in LieRings.FinitePlateau.MagnusProbe
 - ... and 3024 more
 
-### mathlib4 (+6290)
+### mathlib4 (+6360)
 
 - `Action.tensor_ρ_apply` (theorem) in Mathlib.RepresentationTheory.Action
 - `AddEquiv.bracket_def` (theorem) in Mathlib.Algebra.Lie.TransferInstance
@@ -1129,7 +1399,7 @@
 - `CartanMatrix.D_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 - `CartanMatrix.D_three'` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 - `CartanMatrix.D_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- ... and 6240 more
+- ... and 6310 more
 
 ### mini-representation-lie-theory (+6028)
 
@@ -1297,6 +1567,60 @@
 - `SOnMCMC.lin_smul_right` (theorem) in lean.SOnMCMC.SU2
 - ... and 576 more
 
+### zelmanov-problem-6-fibonacci-lean4 (+257)
+
+- `ZelmanovProblem6.CharTwoRing` (class) in ZelmanovProblem6
+- `ZelmanovProblem6.kZero` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.kOne` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.kMul` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_assoc` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_comm` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kZero_add` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_zero` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_self` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_left_comm` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_right_comm` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_cancel_left` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kAdd_cancel_right` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kMul_assoc` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kMul_comm` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kOne_mul` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kMul_one` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kLeft_distrib` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kRight_distrib` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kMul_zero` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kZero_mul` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kOne_ne_zero` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kIte_xor` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum_zero_fn` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum_congr` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum_add` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum_smul` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.kSum_ext_zero` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.eq_of_testBit_eq` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.add_eq_or_of_and_eq_zero` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_one_shiftLeft` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_xor_one_shiftLeft` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_or_one_shiftLeft` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.le_or_one_shiftLeft` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.xor_one_shiftLeft_add_ge` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.rangeMask` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_two_pow_sub_one` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_rangeMask` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.rangeMask_self` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.testBit_zero_of_ge` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.lt_one_shiftLeft_succ` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.TruncPoly` (structure) in ZelmanovProblem6
+- `ZelmanovProblem6.TruncPoly.ext` (theorem) in ZelmanovProblem6
+- `ZelmanovProblem6.tpZero` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.tpAdd` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.tpSmul` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.tpMon` (def) in ZelmanovProblem6
+- `ZelmanovProblem6.tpVar` (def) in ZelmanovProblem6
+- ... and 207 more
+
 ## Update History (1 runs)
 
-- **2026-12-07T06:21:28.530083+00:00**: Checked 32 repos, updated 33, +81930 -0 declarations
+- **2026-12-14T06:25:57.512674+00:00**: Checked 38 repos, updated 39, +119176 -0 declarations
