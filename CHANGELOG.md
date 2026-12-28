@@ -1,6 +1,6 @@
-# Changelog (since 2026-12-14)
+# Changelog (since 2026-12-21)
 
-## New Declarations (134179)
+## New Declarations (138499)
 
 ### COST (+409)
 
@@ -55,6 +55,60 @@
 - `COST.Necessity.not_ack_univ` (theorem) in COST.Necessity
 - `COST.Necessity.ack_id` (theorem) in COST.Necessity
 - ... and 359 more
+
+### Custodian-Theory (+414)
+
+- `CustodianTheory.Display.first_bit` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.semantic_minimum` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.sufficiency_transitive` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticEquivalence.semantic_profile_exact` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticEquivalence.propositional_observation_complete` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticEquivalence.collective_observation_equivalence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticEquivalence.collective_observation_universal` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.dependency_conservation` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.dependency_closure` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.dependency_classifies_presentations` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.SemanticFactorization.observation_redundancy` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.IdentityRealization.binary_observational_recovery` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.IdentityRealization.binary_equivalence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_implies_equivalence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_reduction` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.closure_universe_reduction` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.closure_extensive` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_consequence_iff` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.closure_from_consequence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_consequence_refl` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_consequence_trans` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.implication_implies_identity_consequence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_consequence_preservation` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_consequence_preservation_general` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_equivalence_iff` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_recovery` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.realizability_reduction` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.realizability_implies_closed` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.closed_iff_consequence_recovery` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.universal_realizability_implies_recovery` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Identity.identity_profile_exact` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_relative_double_negation` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_monotone` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_congruence` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_idempotent` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_conjunction` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_is_nucleus` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_dense` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_negation` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.negation_closure` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_maximal` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_maximal_iff` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.test_family_maximal` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_double_negation_iff` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.dense_nucleus_pointwise_completeness` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Algebra.closure_pointwise_completeness` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Minimality.fixed_minimum_iff` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Minimality.least_identity_system` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.Minimality.closed_normal_form` (theorem) in CustodianTheory_Thesis
+- `CustodianTheory.ClosedLogic.closed_true` (theorem) in CustodianTheory_Thesis
+- ... and 364 more
 
 ### DenseMatrix (+320)
 
@@ -528,61 +582,7 @@
 - `Arxiv251021499.irredBundleClassFintype` (instance) in Arxiv251021499.EquivariantKTheory
 - ... and 416 more
 
-### burde-eick-degraaf-filiform-mu (+89)
-
-- `FiliformMu.Poly1` (abbrev) in lean.FiliformMu
-- `FiliformMu.intIsZero` (def) in lean.FiliformMu
-- `FiliformMu.intBeq` (def) in lean.FiliformMu
-- `FiliformMu.p1Beq` (def) in lean.FiliformMu
-- `FiliformMu.pairBeq` (def) in lean.FiliformMu
-- `FiliformMu.p1Trim` (def) in lean.FiliformMu
-- `FiliformMu.p1Add` (def) in lean.FiliformMu
-- `FiliformMu.p1Scale` (def) in lean.FiliformMu
-- `FiliformMu.p1Mul` (def) in lean.FiliformMu
-- `FiliformMu.p1Eval` (def) in lean.FiliformMu
-- `FiliformMu.p1Eval_trim` (theorem) in lean.FiliformMu
-- `FiliformMu.int_sq_nonneg` (theorem) in lean.FiliformMu
-- `FiliformMu.p1Eval_add` (theorem) in lean.FiliformMu
-- `FiliformMu.p1Eval_scale` (theorem) in lean.FiliformMu
-- `FiliformMu.p1Eval_mul` (theorem) in lean.FiliformMu
-- `FiliformMu.p1Eval_eq_zero_of_trim` (theorem) in lean.FiliformMu
-- `FiliformMu.Poly2` (abbrev) in lean.FiliformMu
-- `FiliformMu.p2Trim` (def) in lean.FiliformMu
-- `FiliformMu.p2Add` (def) in lean.FiliformMu
-- `FiliformMu.p2Scale1` (def) in lean.FiliformMu
-- `FiliformMu.p2Mul` (def) in lean.FiliformMu
-- `FiliformMu.p2Beq` (def) in lean.FiliformMu
-- `FiliformMu.p2Lin` (def) in lean.FiliformMu
-- `FiliformMu.p2Prod` (def) in lean.FiliformMu
-- `FiliformMu.p2Eval` (def) in lean.FiliformMu
-- `FiliformMu.p2Eval_trim` (theorem) in lean.FiliformMu
-- `FiliformMu.p2Eval_add` (theorem) in lean.FiliformMu
-- `FiliformMu.p2Eval_scale1` (theorem) in lean.FiliformMu
-- `FiliformMu.p2Eval_mul` (theorem) in lean.FiliformMu
-- `FiliformMu.p2Eval_eq_of_trim` (theorem) in lean.FiliformMu
-- `FiliformMu.pascal_witt_recurrence` (theorem) in lean.FiliformMu
-- `FiliformMu.int_mul_two_right` (theorem) in lean.FiliformMu
-- `FiliformMu.witt_rail_cocycle_bulk` (theorem) in lean.FiliformMu
-- `FiliformMu.witt_rail_cocycle_boundary` (theorem) in lean.FiliformMu
-- `FiliformMu.poly_P_pos` (theorem) in lean.FiliformMu
-- `FiliformMu.u12_contains_v1_sq` (theorem) in lean.FiliformMu
-- `FiliformMu.pertPoly` (def) in lean.FiliformMu
-- `FiliformMu.pertPolySigned` (def) in lean.FiliformMu
-- `FiliformMu.etaTerms` (def) in lean.FiliformMu
-- `FiliformMu.addPairPoly` (def) in lean.FiliformMu
-- `FiliformMu.wittActVec` (def) in lean.FiliformMu
-- `FiliformMu.defectPoly` (def) in lean.FiliformMu
-- `FiliformMu.cocycleResidual` (def) in lean.FiliformMu
-- `FiliformMu.allPairs11` (def) in lean.FiliformMu
-- `FiliformMu.theorem1_eta11_vanishes` (theorem) in lean.FiliformMu
-- `FiliformMu.theorem1_all55_cocycle_equations` (theorem) in lean.FiliformMu
-- `FiliformMu.theorem1_all55_count` (theorem) in lean.FiliformMu
-- `FiliformMu.theorem2_comm_shift_D` (theorem) in lean.FiliformMu
-- `FiliformMu.theorem2_comm_D1_shift` (theorem) in lean.FiliformMu
-- `FiliformMu.theorem2_comm_D_D` (theorem) in lean.FiliformMu
-- ... and 39 more
-
-### computational-representation-theory (+9779)
+### computational-representation-theory (+12430)
 
 - `Variant` (inductive) in lean.EventErasureBenchmark
 - `Variant.label` (def) in lean.EventErasureBenchmark
@@ -634,7 +634,7 @@
 - `Incidence.ProductWitnessTangent.CountedTuple.replay_majorants` (theorem) in lean.CRT.Complexity.ProductBudgets
 - `Incidence.ProductWitnessTangent.AttainableOutput` (def) in lean.CRT.Complexity.ProductBudgets
 - `Incidence.ProductWitnessTangent.AttainableOutput.minimum` (def) in lean.CRT.Complexity.ProductBudgets
-- ... and 9729 more
+- ... and 12380 more
 
 ### coxeter (+205)
 
@@ -690,7 +690,7 @@
 - `Coxeter.le_of_reduced_subword` (theorem) in Coxeter.Bruhat
 - ... and 155 more
 
-### dani-mainkar-graph-lie-algebras (+1180)
+### dani-mainkar-graph-lie-algebras (+1866)
 
 - `GraphLeibniz.IsEquivariantSym` (def) in paper2.lean.GraphLeibniz.EquivariantSym
 - `GraphLeibniz.IsEdgeConst` (def) in paper2.lean.GraphLeibniz.EquivariantSym
@@ -742,7 +742,7 @@
 - `GraphLeibniz.universal_pirashvili_splitting` (theorem) in paper2.lean.GraphLeibniz.LeibnizCohomology
 - `GraphLeibniz.triangleFree_iff_no_coupled_leibniz` (theorem) in paper2.lean.GraphLeibniz.LeibnizCohomology
 - `GraphLeibniz.d2LeibnizTriv` (def) in paper2.lean.GraphLeibniz.LeibnizCohomology
-- ... and 1130 more
+- ... and 1816 more
 
 ### das-distinction-foundations (+673)
 
@@ -798,60 +798,6 @@
 - `DASFoundations.QuantumOSAndOutOfOrderKernel.universal_phase_teleportation_byproduct_fixup` (theorem) in lean.QuantumOSAndOutOfOrderKernel
 - ... and 623 more
 
-### dniester-problem-2-34-lean4 (+217)
-
-- `Dniester234.FieldCharZero` (class) in Dniester234
-- `Dniester234.fsub` (abbrev) in Dniester234
-- `Dniester234.fadd_zero` (theorem) in Dniester234
-- `Dniester234.fadd_right_neg` (theorem) in Dniester234
-- `Dniester234.fsub_self` (theorem) in Dniester234
-- `Dniester234.fmul_one` (theorem) in Dniester234
-- `Dniester234.fright_distrib` (theorem) in Dniester234
-- `Dniester234.fadd_left_cancel` (theorem) in Dniester234
-- `Dniester234.fadd_right_cancel` (theorem) in Dniester234
-- `Dniester234.fmul_zero` (theorem) in Dniester234
-- `Dniester234.fzero_mul` (theorem) in Dniester234
-- `Dniester234.fneg_eq_of_add_eq_zero` (theorem) in Dniester234
-- `Dniester234.fneg_zero` (theorem) in Dniester234
-- `Dniester234.fneg_neg` (theorem) in Dniester234
-- `Dniester234.fneg_add` (theorem) in Dniester234
-- `Dniester234.fmul_neg` (theorem) in Dniester234
-- `Dniester234.fneg_mul` (theorem) in Dniester234
-- `Dniester234.fneg_mul_neg` (theorem) in Dniester234
-- `Dniester234.fsub_eq_zero_iff` (theorem) in Dniester234
-- `Dniester234.fmul_sub` (theorem) in Dniester234
-- `Dniester234.fsub_mul` (theorem) in Dniester234
-- `Dniester234.finv_mul_cancel` (theorem) in Dniester234
-- `Dniester234.fmul_eq_zero` (theorem) in Dniester234
-- `Dniester234.fmul_ne_zero` (theorem) in Dniester234
-- `Dniester234.fnat_add` (theorem) in Dniester234
-- `Dniester234.fnat_one` (theorem) in Dniester234
-- `Dniester234.fone_ne_zero` (theorem) in Dniester234
-- `Dniester234.fsum` (def) in Dniester234
-- `Dniester234.fsum_zero` (theorem) in Dniester234
-- `Dniester234.fsum_congr` (theorem) in Dniester234
-- `Dniester234.fsum_add` (theorem) in Dniester234
-- `Dniester234.fsum_neg` (theorem) in Dniester234
-- `Dniester234.fsum_mul_left` (theorem) in Dniester234
-- `Dniester234.fsum_mul_right` (theorem) in Dniester234
-- `Dniester234.fsum_succ_shift` (theorem) in Dniester234
-- `Dniester234.fsum_reverse` (theorem) in Dniester234
-- `Dniester234.fsum_swap` (theorem) in Dniester234
-- `Dniester234.fsum_single` (theorem) in Dniester234
-- `Dniester234.Poly` (structure) in Dniester234
-- `Dniester234.Poly.ext` (theorem) in Dniester234
-- `Dniester234.Poly.zero` (def) in Dniester234
-- `Dniester234.Poly.const` (def) in Dniester234
-- `Dniester234.Poly.one` (def) in Dniester234
-- `Dniester234.Poly.X` (def) in Dniester234
-- `Dniester234.Poly.add` (def) in Dniester234
-- `Dniester234.Poly.neg` (def) in Dniester234
-- `Dniester234.Poly.sub` (def) in Dniester234
-- `Dniester234.Poly.smul` (def) in Dniester234
-- `Dniester234.Poly.mul` (def) in Dniester234
-- `Dniester234.Poly.pow` (def) in Dniester234
-- ... and 167 more
-
 ### finite-groups (+48)
 
 - `FG.matrix_representation` (structure) in src.matrix_representation
@@ -903,66 +849,12 @@
 - `FG.example_Z₃.Z₃.rep2` (def) in src.linear_space3.examples.Z3
 - `FG.example_Z₃.Z₃.rep2.is_reducible` (lemma) in src.linear_space3.examples.Z3
 
-### flag-major-unimodality (+921)
-
-- `FlagMajor.stripTrailingZeros` (def) in FlagMajor.CoeffList
-- `FlagMajor.stripTrailingZeros_getD` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.stripTrailingZeros_getElem` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.stripTrailingZeros_idem` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.strip_replicate_zero` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff` (def) in FlagMajor.CoeffList
-- `FlagMajor.getD_eq_zero_of_le` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.getD_ofFn` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeff_ofCoeff` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffAdd` (def) in FlagMajor.CoeffList
-- `FlagMajor.getD_coeffAdd` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_coeffAdd` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffShift` (def) in FlagMajor.CoeffList
-- `FlagMajor.getD_coeffShift` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_coeffShift` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.convAtAux` (def) in FlagMajor.CoeffList
-- `FlagMajor.convAt` (def) in FlagMajor.CoeffList
-- `FlagMajor.convAtAux_eq` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.convAt_eq` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffMul` (def) in FlagMajor.CoeffList
-- `FlagMajor.getD_coeffMul` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_coeffMul` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.gaussianCoeffList` (def) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_gaussianCoeffList` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.oneAddList` (def) in FlagMajor.CoeffList
-- `FlagMajor.getD_oneAddList` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_oneAddList` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.prodOneAddList` (def) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_prodOneAddList` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.abrPolyCoeffList` (def) in FlagMajor.CoeffList
-- `FlagMajor.ofCoeff_abrPolyCoeffList` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.getLast?_eq_getD_last` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.strip_eq_self_of_getLast` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffShift_spec` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffAdd_spec` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.natDegree_ofCoeff_of_getLast` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.coeffMul_spec` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.gaussianCoeffList_spec` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.oneAddList_getLast` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.prodOneAddList_getLast` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.abrPolyCoeffList_getLast` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.listPalindromic` (def) in FlagMajor.CoeffList
-- `FlagMajor.listUnimodal` (def) in FlagMajor.CoeffList
-- `FlagMajor.listPalindromic_iff` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.listUnimodal_iff` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.symmetricUnimodalPoly_ofCoeff_iff` (lemma) in FlagMajor.CoeffList
-- `FlagMajor.sl2H` (def) in FlagMajor.Sl2Unimodal
-- `FlagMajor.sl2H_apply` (lemma) in FlagMajor.Sl2Unimodal
-- `FlagMajor.subsetWeight` (def) in FlagMajor.Sl2Unimodal
-- `FlagMajor.opT0p` (def) in FlagMajor.Sl2Unimodal
-- ... and 871 more
-
-### floatlib (+25121)
+### floatlib (+25887)
 
 - `x` (def) in FloatLib.Floats.Formats.Posit.Configured
 - `y` (def) in FloatLib.Floats.Formats.Posit.Configured
 - `lintRoots` (def) in lakefile
-- `linterOptions` (def) in tests.lakefile
+- `linterOptions` (def) in third_party.HardwareFloat.lakefile
 - `usage` (def) in tests.Oracle
 - `FloatLibTests.Check.core` (def) in tests.Check
 - `FloatLibTests.Check.kernels` (def) in tests.Check
@@ -976,6 +868,7 @@
 - `FloatLibTests.Check.transcendentals` (def) in tests.Check
 - `FloatLibTests.Check.reduction` (def) in tests.Check
 - `FloatLibTests.Check.powers` (def) in tests.Check
+- `FloatLibTests.Check.numerics` (def) in tests.Check
 - `FloatLibTests.Check.arb` (def) in tests.Check
 - `FloatLibTests.Check.fmaExhaustive` (def) in tests.Check
 - `FloatLibTests.Check.complex` (def) in tests.Check
@@ -1008,62 +901,7 @@
 - `f2B32` (def) in benchmarks.exact.Workloads
 - `f2M32` (def) in benchmarks.exact.Workloads
 - `f2P32` (def) in benchmarks.exact.Workloads
-- `f2B64` (def) in benchmarks.exact.Workloads
-- ... and 25071 more
-
-### gelfand-kirillov-g2-cn (+262)
-
-- `OscillatorBracket.matrix` (def) in lean.TraceComparison
-- `OscillatorBracket.matrix_traceless` (theorem) in lean.TraceComparison
-- `OscillatorBracket.matrix_quadratic` (theorem) in lean.TraceComparison
-- `OscillatorBracket.matrix_cubic` (theorem) in lean.TraceComparison
-- `OscillatorBracket.oscillator_bracket_traces` (theorem) in lean.TraceComparison
-- `AngularJacobi.br` (def) in lean.AngularJacobi
-- `AngularJacobi.two` (def) in lean.AngularJacobi
-- `AngularJacobi.three` (def) in lean.AngularJacobi
-- `AngularJacobi.six` (def) in lean.AngularJacobi
-- `AngularJacobi.invariant` (def) in lean.AngularJacobi
-- `AngularJacobi.middle` (def) in lean.AngularJacobi
-- `AngularJacobi.jacobi` (theorem) in lean.AngularJacobi
-- `AngularJacobi.reverse` (theorem) in lean.AngularJacobi
-- `AngularJacobi.same` (theorem) in lean.AngularJacobi
-- `AngularJacobi.addR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.subR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.zeroL` (theorem) in lean.AngularJacobi
-- `AngularJacobi.zeroR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.twoL` (theorem) in lean.AngularJacobi
-- `AngularJacobi.twoR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.threeL` (theorem) in lean.AngularJacobi
-- `AngularJacobi.threeR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.lowered` (theorem) in lean.AngularJacobi
-- `AngularJacobi.raising_invariant` (theorem) in lean.AngularJacobi
-- `AngularJacobi.lowering_invariant` (theorem) in lean.AngularJacobi
-- `AngularJacobi.eliminate` (theorem) in lean.AngularJacobi
-- `AngularJacobi.prodR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.negR` (theorem) in lean.AngularJacobi
-- `AngularJacobi.quadratic_relations` (theorem) in lean.AngularJacobi
-- `AngularJacobi.casimir_correction` (theorem) in lean.AngularJacobi
-- `AngularJacobi.commutes_bracket` (theorem) in lean.AngularJacobi
-- `AngularJacobi.casimir` (def) in lean.AngularJacobi
-- `AngularJacobi.sl2_casimir` (theorem) in lean.AngularJacobi
-- `AngularJacobi.central_on_generators` (theorem) in lean.AngularJacobi
-- `OscillatorWeights.Slot` (inductive) in lean.OscillatorWeights
-- `OscillatorWeights.Entry` (inductive) in lean.OscillatorWeights
-- `OscillatorWeights.Index` (abbrev) in lean.OscillatorWeights
-- `OscillatorWeights.Poly` (inductive) in lean.OscillatorWeights
-- `OscillatorWeights.ev` (def) in lean.OscillatorWeights
-- `OscillatorWeights.deriv` (def) in lean.OscillatorWeights
-- `OscillatorWeights.power` (def) in lean.OscillatorWeights
-- `OscillatorWeights.f₁` (def) in lean.OscillatorWeights
-- `OscillatorWeights.g₁` (def) in lean.OscillatorWeights
-- `OscillatorWeights.f₂` (def) in lean.OscillatorWeights
-- `OscillatorWeights.g₂` (def) in lean.OscillatorWeights
-- `OscillatorWeights.minor` (def) in lean.OscillatorWeights
-- `OscillatorWeights.vector` (def) in lean.OscillatorWeights
-- `OscillatorWeights.weight_power` (theorem) in lean.OscillatorWeights
-- `OscillatorWeights.weight_vector` (theorem) in lean.OscillatorWeights
-- `OscillatorWeights.Positive` (inductive) in lean.OscillatorWeights
-- ... and 212 more
+- ... and 25837 more
 
 ### joyalRepresentationTheorem (+9)
 
@@ -1293,7 +1131,7 @@
 - `LeanRidgelet.apply_rieszRepresenter` (theorem) in LeanRidgelet.Operator.FiberSynthesis
 - ... and 2673 more
 
-### lean-verified-papers (+2753)
+### lean-verified-papers (+4427)
 
 - `TwistFiveVerified.primitive` (theorem) in 03_SL2F5_Spin_and_Legendre_Stride_Full_Lean.sources.companion.TwistFiveVerified
 - `TwistFiveVerified.summation` (theorem) in 03_SL2F5_Spin_and_Legendre_Stride_Full_Lean.sources.companion.TwistFiveVerified
@@ -1345,7 +1183,7 @@
 - `LegendreStride.K` (def) in 03_SL2F5_Spin_and_Legendre_Stride_Full_Lean.sources.paper3b.StrideDefs
 - `LegendreStride.D1Dh` (def) in 03_SL2F5_Spin_and_Legendre_Stride_Full_Lean.sources.paper3b.StrideDefs
 - `LegendreStride.p_ne_zero` (theorem) in 03_SL2F5_Spin_and_Legendre_Stride_Full_Lean.sources.paper3b.StrideDefs
-- ... and 2703 more
+- ... and 4377 more
 
 ### lie-algebras (+3074)
 
@@ -1401,7 +1239,7 @@
 - `FreeMetabelian.Evaluation.componentEval_generatorBracket` (theorem) in LieRings.Metabelian.FreeEvaluation
 - ... and 3024 more
 
-### mathlib4 (+6454)
+### mathlib4 (+6509)
 
 - `Action.tensor_ρ_apply` (theorem) in Mathlib.RepresentationTheory.Action
 - `AddEquiv.bracket_def` (theorem) in Mathlib.Algebra.Lie.TransferInstance
@@ -1421,39 +1259,39 @@
 - `Algebra.instLieAdmissibleAlgebra` (def) in Mathlib.Algebra.NonAssoc.LieAdmissible.Defs
 - `AlgebraicGeometry.instGeometricallyIrreducibleMorphismRestrict` (instance) in Mathlib.AlgebraicGeometry.Geometrically.Irreducible
 - `Array.toSubarray_eq_min` (theorem) in Init.Data.Slice.Array.Lemmas
-- `CartanMatrix.A` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_apply_le_zero_of_ne` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_isSymm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_submatrix_revPerm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.A_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.B_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.C_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_four` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_isSymm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_submatrix_swap` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_submatrix_swap_zero_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_three'` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- `CartanMatrix.D_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-- ... and 6404 more
+- `CartanMatrix.A` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_apply_le_zero_of_ne` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_isSymm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_submatrix_revPerm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.A_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.B_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_submatrix_castSucc` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_transpose` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.C_two` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D` (def) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_diag` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_four` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_isSymm` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_off_diag_nonpos` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_submatrix_castLE` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_submatrix_swap` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_submatrix_swap_zero_one` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- `CartanMatrix.D_three` (theorem) in Mathlib.LinearAlgebra.Matrix.Cartan.Standard
+- ... and 6459 more
 
 ### mini-representation-lie-theory (+6028)
 
@@ -1508,60 +1346,6 @@
 - `MiniKacMoodyAlgebras.ShapovalovForm.computeDeterminant` (def) in mini-kac-moody-algebras.MiniKacMoodyAlgebras.Representation.VermaModules
 - `MiniKacMoodyAlgebras.verma_free_over_n_minus` (theorem) in mini-kac-moody-algebras.MiniKacMoodyAlgebras.Representation.VermaModules
 - ... and 5978 more
-
-### minkowski-lorentz-algebra (+941)
-
-- `MinkowskiLorentz.minkowskiBilin` (def) in Challenge
-- `MinkowskiLorentz.lorentzAlgebra` (def) in Challenge
-- `MinkowskiLorentz.boostEnd` (def) in Challenge
-- `MinkowskiLorentz.rotEnd` (def) in Challenge
-- `MinkowskiLorentz.hodgeMatrix` (def) in Challenge
-- `MinkowskiLorentz.hodgeEnd` (def) in Challenge
-- `MinkowskiLorentz.sl2CReal` (abbrev) in Challenge
-- `MinkowskiLorentz.sl2CRealMat` (def) in Challenge
-- `MinkowskiLorentz.pauli` (def) in Challenge
-- `MinkowskiLorentz.spinOf` (def) in Challenge
-- `MinkowskiLorentz.spinMatrix` (def) in Challenge
-- `MinkowskiLorentz.Bridge.lorentzAlgebra_eq` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.sl2CRealMat_eq` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.hodgeMatrix_eq` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.lorentzHodge_coe` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.form_eq` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s6` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s8` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.cs0` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.cs1` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.cs2` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.tA` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.spinOf_eq` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.spinMatrix_toEuclideanLin` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.skew_entries` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.spinOf_hodgeMatrix` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s4a` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s4b` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.gmat` (def) in Solution
-- `MinkowskiLorentz.Bridge.gimat` (def) in Solution
-- `MinkowskiLorentz.Bridge.gmat_mul_gimat` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.gimat_mul_gmat` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conj_trace` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conj_trace'` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conj_mul` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conj_inv_left` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conj_inv_right` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.conjG` (def) in Solution
-- `MinkowskiLorentz.Bridge.conj_spinMat` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.e2` (def) in Solution
-- `MinkowskiLorentz.Bridge.e2_apply` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.spinMatrix_boostEnd` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.spinMatrix_rotEnd` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s1_apply` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.jmat` (def) in Solution
-- `MinkowskiLorentz.Bridge.jmat_mul_self` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.jclm` (def) in Solution
-- `MinkowskiLorentz.Bridge.jclm_mul_self` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.exp_two_pi_jclm` (theorem) in Solution
-- `MinkowskiLorentz.Bridge.s9` (theorem) in Solution
-- ... and 891 more
 
 ### modularreptheory (+1)
 
@@ -1621,6 +1405,60 @@
 - `Stage38DRegression.c1_wrong_point` (theorem) in Tests.Regression
 - ... and 3678 more
 
+### popa-mixing-cartan (+504)
+
+- `PopaMixing.vN` (def) in PopaMixing.Defs
+- `PopaMixing.normalizer` (def) in PopaMixing.Defs
+- `PopaMixing.IsCartan` (structure) in PopaMixing.Defs
+- `PopaMixing.IsIIOneFactor` (structure) in PopaMixing.Defs
+- `PopaMixing.UConj` (def) in PopaMixing.Defs
+- `PopaMixing.ApproxInnerImage` (def) in PopaMixing.Defs
+- `PopaMixing.IsMixing` (def) in PopaMixing.Defs
+- `PopaMixing.IsEssFree` (def) in PopaMixing.Defs
+- `PopaMixing.L2` (abbrev) in PopaMixing.Defs
+- `PopaMixing.mulOps` (def) in PopaMixing.Defs
+- `PopaMixing.IsTranslation` (def) in PopaMixing.Defs
+- `PopaMixing.crossedProduct` (def) in PopaMixing.Defs
+- `PopaMixing.baseAlgebra` (def) in PopaMixing.Defs
+- `PopaMixing.Grp` (def) in PopaMixing.Defs
+- `PopaMixing.IsAmenable` (def) in PopaMixing.Defs
+- `PopaMixing.e0` (def) in PopaMixing.LevelChain
+- `PopaMixing.f0` (def) in PopaMixing.LevelChain
+- `PopaMixing.chain` (def) in PopaMixing.LevelChain
+- `PopaMixing.e0_prob` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_prob` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.isChain_chain` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.run_congr` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_mix_free` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.XX` (def) in PopaMixing.LevelChain
+- `PopaMixing.measurable_XX` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_next` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.eps_cut` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.eps_dir` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_edges` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_mix_high` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_proj` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.chain_act` (lemma) in PopaMixing.LevelChain
+- `PopaMixing.vm` (def) in PopaMixing.Space
+- `PopaMixing.PP` (def) in PopaMixing.Space
+- `PopaMixing.meas_fam` (lemma) in PopaMixing.Space
+- `PopaMixing.PP_eq` (lemma) in PopaMixing.Space
+- `PopaMixing.PP_proj` (lemma) in PopaMixing.Space
+- `PopaMixing.mu0` (def) in PopaMixing.Space
+- `PopaMixing.mu0_lim` (lemma) in PopaMixing.Space
+- `PopaMixing.mu0_eval` (lemma) in PopaMixing.Space
+- `PopaMixing.mu0_cons` (lemma) in PopaMixing.Space
+- `PopaMixing.XX0` (def) in PopaMixing.Space
+- `PopaMixing.meas_XX0` (lemma) in PopaMixing.Space
+- `PopaMixing.Xs` (abbrev) in PopaMixing.Space
+- `PopaMixing.mu` (def) in PopaMixing.Space
+- `PopaMixing.cx` (def) in PopaMixing.Space
+- `PopaMixing.meas_cx` (lemma) in PopaMixing.Space
+- `PopaMixing.map_val` (lemma) in PopaMixing.Space
+- `PopaMixing.map_cx` (lemma) in PopaMixing.Space
+- `PopaMixing.cx_pj` (lemma) in PopaMixing.Space
+- ... and 454 more
+
 ### son-mcmc (+626)
 
 - `SOnMCMC.abs_sin_nat_mul_le` (theorem) in lean.SOnMCMC.CircleSampler
@@ -1677,4 +1515,4 @@
 
 ## Update History (1 runs)
 
-- **2026-12-21T06:29:08.978415+00:00**: Checked 39 repos, updated 40, +127725 -0 declarations
+- **2026-12-28T06:38:07.738164+00:00**: Checked 36 repos, updated 37, +131990 -0 declarations
